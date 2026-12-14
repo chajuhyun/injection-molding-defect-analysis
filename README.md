@@ -66,3 +66,9 @@ shot마다 공정 변수 36개(시간·압력·온도·위치/속도)가 기록�
 install.packages(c("tidyverse", "caret", "rpart", "rpart.plot", "gridExtra", "pROC", "randomForest"))
 source("injection_defect_analysis.R")
 ```
+
+## 📄 자료
+
+| 파일 | 내용 |
+|---|---|
+| [최종보고서_사출성형_불량원인.pdf](docs/최종보고서_사출성형_불량원인.pdf) | 데이터마이닝및실습 최종 보고서 (학번은 가렸어요) |
